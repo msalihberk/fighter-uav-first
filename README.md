@@ -1,2 +1,2 @@
-# fighting-uav-first
-Demo ArduPilot Fighting UAV Project
+# fighter-uav-first
+An Fighter UAV project based on YOLO, using ArduPlane, ROS 2, and Python
